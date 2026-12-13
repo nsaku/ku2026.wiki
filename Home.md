@@ -1,6 +1,8 @@
 # 2026年12月15日 講義資料
 
-[講義資料（PDF, 3.5 MB）](https://github.com/nsaku/ku2026/raw/main/261215_lecture.pdf)<br/>
+[講義資料（PDF, 3.6 MB）](https://github.com/nsaku/ku2026/raw/main/261215_lecture.pdf)<br/>
+
+[中心極限定理（ZIP, 19 KB）](https://github.com/nsaku/ku2026/raw/main/clt-0.7.0.zip)<br/>
 
 [デモデータ（ZIP, 26 KB, PWつき）](https://github.com/nsaku/ku2026/raw/main/261215_sampledata.zip)<br/>
 * Excel元データと、MetaboAnalyst入力用CSVファイル<br/>
