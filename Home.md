@@ -2,7 +2,7 @@
 
 [講義資料（PDF, 3.6 MB）](https://github.com/nsaku/ku2026/raw/main/261215_lecture.pdf)<br/>
 
-[中心極限定理アプリ（ZIP, 11 KB）](https://github.com/nsaku/ku2026/raw/main/clt-0.7.0.zip)<br/>
+[中心極限定理アプリ（ZIP, 11 KB）](https://github.com/nsaku/ku2026/raw/main/clt-0.7.1.zip)<br/>
 * 中心極限定理の理解を深められるアプリです。zipを解凍後、ウェブブラウザを使って、cltフォルダ内のindex.htmlを開いてください。<br/>
 
 [デモデータ（ZIP, 26 KB, PWつき）](https://github.com/nsaku/ku2026/raw/main/261215_sampledata.zip)<br/>
